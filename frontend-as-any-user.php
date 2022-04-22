@@ -6,7 +6,7 @@ Author: Jose Mortellaro
 Author URI: https://josemortellaro.com/
 Text Domain: faau
 Domain Path: /languages/
-Version: 0.0.1
+Version: 0.0.2
 */
 /*  This program is free software; you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -31,6 +31,7 @@ if(
 	&& !isset( $_REQUEST['action'] )
 	&& !isset( $_REQUEST['_locale'] )
 	&& !isset( $_REQUEST['elementor-preview'] )
+	&& !isset( $_REQUEST['elementor_library'] )
 ){
 	$activation = !isset( $_COOKIE['fnlof_incognito'] ) ? true : sanitize_text_field( $_COOKIE['fnlof_incognito'] );
 	if( $activation && 'false' !== $activation ){
