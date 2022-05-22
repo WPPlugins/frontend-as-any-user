@@ -3,8 +3,8 @@ Contributors: giuse
 Donate link:
 Tags: logged out, incognito mode, full page cache hassles
 Requires at least: 4.6
-Tested up to: 5.9.3
-Stable tag: 0.0.2
+Tested up to: 6.0
+Stable tag: 0.0.3
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -20,19 +20,15 @@ Usually, to avoid this problem you visit the page in incognito window, but you m
 
 This plugin will help you to prevent this kind of problems.
 
-After activation in the admin top bar you will find a switch to activate/deactivate the incognito mode.
-The switch position will be saved in your browser until you delete your browser cookies.
-When you activate the incognito mode, you will see the frontend as you were not logged in.
-Be careful, all the administrators will be able to switch between normal and incognito mode. All the administrators should care about their settings.
-
-If you have a plugin for server cache, you are logged in and the incognito mode is active, you will see non-cached pages on frontend.
-To see the cached pages, you have to really log out.
-At least that's the behaviour with the most popular cache plugins.
+It has no settings, if the plugin is active you will always see the forntend as any user who is not logged in. You need to deactivate the plugin if you want to see the pages as a logged-in user.
 
 
 == Changelog ==
 
 
+
+= 0.0.3 =
+* Removed: no more switch. You need to deactivate the plugin instead of turning off the switch
 
 = 0.0.2 =
 * Fix: conflict with Elementor templates
