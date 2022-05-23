@@ -1,10 +1,10 @@
 <?php
 /*
 Plugin Name: Frontend As Any User
-Description: After activation even if you are logged in, you will see the website as any unlogged users. No settings for this plugin.
+Description: It adds an incognito mode switch to the admin top bar to activate the incognito mode and see the frontend as any other user.
 Author: Jose Mortellaro
 Author URI: https://josemortellaro.com/
-Text Domain: frontend-as-any-user
+Text Domain: faau
 Domain Path: /languages/
 Version: 0.0.4
 */
